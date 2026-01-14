@@ -36,7 +36,9 @@
     ".next/types/**/*.ts",
     "app/lib/placeholder-data.ts",
     "scripts/seed.js",
-    ".next/dev/types/**/*.ts"
+    ".next/dev/types/**/*.ts",
+    "app/scripts/seed.js", 
+    "app/scripts/seed.js"
   ],
   "exclude": [
     "node_modules"
